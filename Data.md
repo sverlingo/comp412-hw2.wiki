@@ -5,7 +5,7 @@ Public Health Statistics - Life Expectancy by Community Area (Data for Community
 - This file contains the data on life expectancy in years per community area.
 
 Public Health Statistics - Selected Public Health Indicators by Community Area (Data for Community Area: Percent of Population Living in Poverty) (https://data.cityofchicago.org/Health-Human-Services/Public-Health-Statistics-Selected-public-health-in/iqnk-2tcu)
--Saved as Health_Indicators.csv
--This file contains the data on percent of people living in poverty per community area. 
+- Saved as Health_Indicators.csv
+- This file contains the data on percent of people living in poverty per community area. 
 
 To Note: These data sets have community areas consistently numbered 1 through 77 across the Chicago area.
